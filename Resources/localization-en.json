@@ -1,0 +1,10 @@
+{
+  "Locales": "Available locales: {locales}",
+  "LocaleNotFound": "Specified locale \"{input}\" was not found",
+  "LocaleSet": "Locale has been successfully changed",
+  "TimeSpan_Day": "{} days",
+  "TimeSpan_Hour": "{} hours",
+  "TimeSpan_Minute": "{} minutes",
+  "TimeSpan_Second": "{} seconds",
+  "TimeSpan_Delimiter": " "
+}

@@ -1,0 +1,28 @@
+{
+    "Commands": {
+        "Locale": {
+            "Aliases": [
+                "lang",
+                "language",
+                "locale"
+            ],
+            "Middleware": [
+            ]
+        },
+        "Reload": {
+            "Aliases": [
+                "reload"
+            ],
+            "Middleware": "Configuration"
+        } 
+    },
+    "DefaultLocale": "en",
+    "Locales":{
+        "ru": [
+            "русский"
+        ],
+        "en": [
+            "english"
+        ]
+    }
+}

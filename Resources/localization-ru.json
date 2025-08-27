@@ -1,0 +1,10 @@
+{
+  "Locales": "Доступные языки: {locales}",
+  "LocaleNotFound": "Выбранный язык \"{input}\" не найден",
+  "LocaleSet": "Язык был изменен",
+  "TimeSpan_Day": "{} дней",
+  "TimeSpan_Hour": "{} часов",
+  "TimeSpan_Minute": "{} минут",
+  "TimeSpan_Second": "{} секунд",
+  "TimeSpan_Delimiter": " "
+}
